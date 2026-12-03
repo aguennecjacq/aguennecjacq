@@ -7,4 +7,4 @@ Research interest:
   - Decomposition problems (e.g. Cartoon + Texture decomposition)
   - Optimisation / Plug and play
   - Low dimensional problems (sparsity, low rank, etc...)
-  - Analysis of defects in complex-valued signal.
+  - Analysis of defects in complex-valued signals.
